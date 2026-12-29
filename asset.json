@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "wood-oak-varnished",
+  "title": "Varnished oak",
+  "description": "Clear-varnished oak for Blender and Cycles, as used on modern furniture: light, honey or brown.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/wood-oak-varnished",
+  "tags": [
+    "furniture",
+    "modern",
+    "oak",
+    "school",
+    "varnish",
+    "wood"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  }
+}
