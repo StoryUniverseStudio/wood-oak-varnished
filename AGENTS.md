@@ -1,6 +1,8 @@
 # Varnished oak: notes for AI agents
 
-Clear-varnished oak for Blender and Cycles, as used on modern furniture: light, honey or brown. There are no models here. `README.md` explains it to people. This file covers what you need to use or change it.
+Clear-varnished oak for Blender and Cycles, as used on modern furniture: light, honey or brown. There are no models here. `README.md` explains it to people.
+
+**Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
 ## Use it from Python
 
@@ -22,20 +24,4 @@ material = dst.materials[0]
 
 ## Change it
 
-1. Edit `LOOKS` or the node group in `source/build.py`. It makes the `.blend` file, so don't edit that by hand.
-2. Rebuild:
-   ```
-   blender -b --factory-startup --python-exit-code 1 -P source/build.py
-   ```
-3. Look at it close up and from a few metres away.
-
-- Keep the material and attribute names the same, because other scenes use them by name.
-
-## Rules for changes
-
-- Keep everything CC0. Only add textures or models that are CC0 themselves, and link each one in the readme.
-- Say in the readme that AI was used, and name the model.
-- Don't put personal details, private project names or folder paths in any file. Blender writes your folder path into every `.blend` it saves, so search the uncompressed file for it before committing.
-- Keep each file under 100 MB, which is GitHub's limit.
-- Add a line to **Versions** in the readme, change `version` in `asset.json`, and tag the release to match.
-- Keep the rest of `asset.json` true. After a rebuild, set each dependency to the version you built with. If you add or remove a texture, change `sources`.
+The script is `wood-oak-varnished/make.py` in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). Change it there, make the Blender file again with its `build.py`, then follow the shared guide. Look at it close up and from a few metres away.

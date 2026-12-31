@@ -48,13 +48,9 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested.
 
 It was made by eye, from general knowledge of oak furniture with a clear finish. It isn't a copy of any particular piece.
 
-## Rebuilding it
+## Changing the design
 
-From this folder, run:
-
-```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
-```
+You don't need any scripts to use this. The one that makes the Blender file is in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring), with those for our other assets.
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and other details are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -77,4 +73,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version

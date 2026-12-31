@@ -1,23 +1,39 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "wood-oak-varnished",
   "title": "Varnished oak",
   "description": "Clear-varnished oak for Blender and Cycles, as used on modern furniture: light, honey or brown.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/wood-oak-varnished",
-  "tags": [
-    "furniture",
-    "modern",
-    "oak",
-    "school",
-    "varnish",
-    "wood"
-  ],
+  "tags": ["furniture", "modern", "oak", "school", "varnish", "wood"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Brown oak", "kind": "material", "file": "Varnished oak.blend", "attributes": ["cavity", "damp", "grime", "tone", "wear"]},
+      {
+        "name": "Brown oak end grain",
+        "kind": "material",
+        "file": "Varnished oak.blend",
+        "attributes": ["cavity", "damp", "grime", "tone", "wear"]
+      },
+      {"name": "Honey oak", "kind": "material", "file": "Varnished oak.blend", "attributes": ["cavity", "damp", "grime", "tone", "wear"]},
+      {
+        "name": "Honey oak end grain",
+        "kind": "material",
+        "file": "Varnished oak.blend",
+        "attributes": ["cavity", "damp", "grime", "tone", "wear"]
+      },
+      {"name": "Light oak", "kind": "material", "file": "Varnished oak.blend", "attributes": ["cavity", "damp", "grime", "tone", "wear"]},
+      {
+        "name": "Light oak end grain",
+        "kind": "material",
+        "file": "Varnished oak.blend",
+        "attributes": ["cavity", "damp", "grime", "tone", "wear"]
+      }
+    ]
   }
 }
